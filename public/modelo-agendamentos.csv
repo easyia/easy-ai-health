@@ -1,0 +1,3 @@
+id_municipio;nome_completo;data_nascimento;telefone_1;telefone_2;cns;ubs;data_consulta;hora_consulta;tipo_atendimento;especialidade
+EXEMPLO-1;Maria Exemplo da Silva;04/03/1958;(89) 99999-0001;;;UBS Centro;15/01/2027;08:30;consulta;Clínica geral
+EXEMPLO-2;José Exemplo Pereira;20/11/1990;(89) 3422-0002;(89) 99888-0003;;UBS Centro;16/01/2027;14:00;exame;
